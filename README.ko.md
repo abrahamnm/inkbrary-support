@@ -16,6 +16,10 @@ Inkbrary는 전자책을 정리하고 Wi-Fi로 전자책 리더에 보내는 iPh
 
 ![주머니 속 전자책 라이브러리](images/library.ko.webp)
 
+## Inkbrary가 Android로 찾아갑니다
+
+Android 버전은 지금 개발 중이며 베타를 준비하고 있습니다. 일정은 아직 정해지지 않았습니다. [대기자 명단에 등록](https://inkbrary.app/ko/android)하시면 베타가 준비되었을 때 이메일로 알려 드립니다.
+
 ## 버그 신고 및 기능 제안
 
 [이슈를 열고](../../issues/new/choose) Inkbrary 버전, iOS 버전, 전자책 리더 모델을 적어 주세요.

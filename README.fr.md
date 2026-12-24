@@ -16,6 +16,10 @@ Inkbrary est une app pour iPhone et iPad qui organise vos livres numériques et 
 
 ![Vos livres numériques, dans la poche](images/library.fr.webp)
 
+## Inkbrary arrive sur Android
+
+La version Android est en cours de développement et une bêta se prépare. Il n’y a pas encore de date. [Rejoignez la liste d’attente](https://inkbrary.app/fr/android) pour recevoir un e-mail quand la bêta sera prête.
+
 ## Signaler un bug ou demander une fonctionnalité
 
 [Ouvrez une issue](../../issues/new/choose) en indiquant votre version d’Inkbrary, votre version d’iOS et le modèle de votre liseuse.

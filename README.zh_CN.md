@@ -16,6 +16,10 @@ Inkbrary 是一款 iPhone 和 iPad 应用，用来整理你的电子书，并通
 
 ![把电子书库装进口袋](images/library.zh_CN.webp)
 
+## Inkbrary 正在开发 Android 版
+
+Android 版正在开发中，测试版也在准备，目前还没有确定日期。[加入候补名单](https://inkbrary.app/zh-hans/android)，测试版准备好时你会收到邮件通知。
+
 ## 报告问题或提出功能建议
 
 [新建 issue](../../issues/new/choose)，并写明 Inkbrary 版本、iOS 版本和阅读器型号。

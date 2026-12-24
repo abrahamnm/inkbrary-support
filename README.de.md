@@ -16,6 +16,10 @@ Inkbrary ist eine App für iPhone und iPad, die Ihre E-Books verwaltet und per W
 
 ![Ihre E-Book-Bibliothek für unterwegs](images/library.de.webp)
 
+## Inkbrary kommt auf Android
+
+Die Android-Version ist in Entwicklung und eine Beta wird vorbereitet. Einen Termin gibt es noch nicht. [Tragen Sie sich in die Warteliste ein](https://inkbrary.app/de/android), und Sie erhalten eine E-Mail, sobald die Beta bereit ist.
+
 ## Fehler melden oder Funktion vorschlagen
 
 [Öffnen Sie ein Issue](../../issues/new/choose) und nennen Sie Ihre Inkbrary-Version, Ihre iOS-Version und Ihr E-Reader-Modell.

@@ -16,6 +16,10 @@ Inkbraryは、電子書籍を整理し、Wi-Fiで電子書籍リーダーに送�
 
 ![電子書籍を、ポケットに](images/library.ja.webp)
 
+## InkbraryはAndroidにも登場します
+
+Android版は現在開発中で、ベータ版の準備を進めています。時期はまだ未定です。[ウェイトリストに登録](https://inkbrary.app/ja/android)すると、ベータ版の準備ができたときにメールでお知らせします。
+
 ## 不具合の報告・機能のリクエスト
 
 [issueを作成](../../issues/new/choose)し、Inkbraryのバージョン、iOSのバージョン、リーダーの機種を書いてください。
