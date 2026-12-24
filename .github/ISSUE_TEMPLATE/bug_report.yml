@@ -1,0 +1,49 @@
+name: Bug report
+description: Something in Inkbrary doesn't work as expected
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Issues are public. Please don't include passwords, server addresses or personal files.
+  - type: input
+    id: app-version
+    attributes:
+      label: Inkbrary version
+      placeholder: "1.2.0"
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: iPhone or iPad model and iOS version
+    validations:
+      required: true
+  - type: input
+    id: reader
+    attributes:
+      label: E-reader and its software
+      placeholder: "Kobo Clara with KOReader"
+  - type: dropdown
+    id: connection
+    attributes:
+      label: How are you connecting to the e-reader?
+      options:
+        - FileSync plugin
+        - calibre wireless
+        - CrossPoint
+        - Web browser on the e-reader
+        - OPDS catalog
+        - WebDAV
+        - Send to Kindle
+        - Not related to a connection
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened, and what did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce

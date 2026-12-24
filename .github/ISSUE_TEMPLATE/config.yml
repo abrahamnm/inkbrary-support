@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Private support
+    url: https://inkbrary.app/en/support
+    about: Use this if your report includes private details.
+  - name: FileSync bugs
+    url: https://github.com/abrahamnm/filesync.koplugin/issues
+    about: The KOReader plugin has its own repository.
