@@ -4,10 +4,10 @@
 
 ![كتاب يقفز من هاتف إلى جهاز قراءة بينما يراقبه قط برتقالي من فوق كومة كتب](images/header.webp)
 
-**Inkbrary تطبيق مغلق المصدر، ولا يحتوي هذا المستودع على شيفرته المصدرية.**
+‏**Inkbrary تطبيق مغلق المصدر، ولا يحتوي هذا المستودع على شيفرته المصدرية.**
 يمكنك هنا الإبلاغ عن الأخطاء وطلب الميزات وقراءة [سجل التغييرات](CHANGELOG.md) (بالإنجليزية).
 
-Inkbrary تطبيق لأجهزة iPhone وiPad ينظّم كتبك الإلكترونية ويرسلها إلى جهاز القراءة عبر Wi-Fi. التطبيق مجاني، مع شراء اختياري لمرة واحدة لنسخة Pro، ويتطلب iOS 17 أو أحدث.
+‏Inkbrary تطبيق لأجهزة iPhone وiPad ينظّم كتبك الإلكترونية ويرسلها إلى جهاز القراءة عبر Wi-Fi. التطبيق مجاني، مع شراء اختياري لمرة واحدة لنسخة Pro، ويتطلب iOS 17 أو أحدث.
 
 - [الموقع](https://inkbrary.app/ar)
 - [App Store](https://apps.apple.com/app/inkbrary/id6809373780)
@@ -22,27 +22,27 @@ Inkbrary تطبيق لأجهزة iPhone وiPad ينظّم كتبك الإلكت�
 
 البلاغات علنية، فلا تنشر كلمات مرور أو عناوين خوادم أو ملفات شخصية. إذا احتاج بلاغك إلى شيء منها، فاستخدم [صفحة الدعم](https://inkbrary.app/ar/support).
 
-## Inkbrary وFileSync
+## ‏Inkbrary وFileSync
 
 [![يعمل مع FileSync](images/filesync.ar.webp)](https://github.com/abrahamnm/filesync.koplugin)
 
 أنا أطوّر المشروعين، وكل منهما مستقل عن الآخر:
 
-- [**FileSync**](https://github.com/abrahamnm/filesync.koplugin) إضافة مجانية ومفتوحة المصدر لـ KOReader (AGPL-3.0). تعمل وحدها من أي متصفح، ولا تحتاج إلى Inkbrary لاستخدامها.
-- **Inkbrary** تطبيق مغلق المصدر. يمكنه استخدام FileSync لإرسال الكتب إلى KOReader، ويعمل مع KOReader من دونها أيضًا.
+- ‏[**FileSync**](https://github.com/abrahamnm/filesync.koplugin) إضافة مجانية ومفتوحة المصدر لـ KOReader (AGPL-3.0). تعمل وحدها من أي متصفح، ولا تحتاج إلى Inkbrary لاستخدامها.
+- ‏**Inkbrary** تطبيق مغلق المصدر. يمكنه استخدام FileSync لإرسال الكتب إلى KOReader، ويعمل مع KOReader من دونها أيضًا.
 
 أبلغ عن أخطاء FileSync في [مستودع FileSync](https://github.com/abrahamnm/filesync.koplugin/issues).
 
-## Inkbrary وCrossPoint
+## ‏Inkbrary وCrossPoint
 
 [![يعمل مع CrossPoint](images/crosspoint.ar.webp)](https://inkbrary.app/ar/crosspoint)
 
-CrossPoint برنامج ثابت مفتوح المصدر لأجهزة Xteink. يرسل إليه Inkbrary كتب EPUB وشاشات السكون عبر Wi-Fi، ويحفظها في مكتبتك، ويزامن تقدّم القراءة مع Pro.
+‏CrossPoint برنامج ثابت مفتوح المصدر لأجهزة Xteink. يرسل إليه Inkbrary كتب EPUB وشاشات السكون عبر Wi-Fi، ويحفظها في مكتبتك، ويزامن تقدّم القراءة مع Pro.
 
 - **كتب EPUB:** تُرسل عبر Wi-Fi، وتبقى في مكتبتك لإرسالها مجددًا في أي وقت.
 - **شاشات السكون:** تُقصّ وتُضبط درجاتها لشاشة الجهاز، وتُرسل مع كتبك.
 - **تقدّم القراءة:** مع Pro، عبر مزامنة التقدّم المدمجة في CrossPoint.
-- **PDF والقصص المصوّرة:** لا تُرسل. يرسل Inkbrary إلى CrossPoint كتب EPUB فقط.
+- ‏**PDF والقصص المصوّرة:** لا تُرسل. يرسل Inkbrary إلى CrossPoint كتب EPUB فقط.
 
 للاتصال:
 
